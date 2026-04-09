@@ -1,18 +1,71 @@
-## Getting Started
+# 🚀 CAPSTONE-DSA (CRT Training – SIT Pune)
 
-Welcome to the VS Code Java world. Here is a guideline to help you get started to write Java code in Visual Studio Code.
+This repository contains my work for the **Capstone Project Training Program (CRT)** conducted by the Department of Computer Science & Engineering at Symbiosis Institute of Technology, Pune.
 
-## Folder Structure
+---
 
-The workspace contains two folders by default, where:
+## 👨‍🎓 Student Details
 
-- `src`: the folder to maintain sources
-- `lib`: the folder to maintain dependencies
+* **Name:** Mohammad Ahmad
+* **Program:** B.Tech CSE (2023–2027)
+* **Institute:** Symbiosis Institute of Technology, Pune
 
-Meanwhile, the compiled output files will be generated in the `bin` folder by default.
+---
 
-> If you want to customize the folder structure, open `.vscode/settings.json` and update the related settings there.
+## 📂 Repository Structure
 
-## Dependency Management
+```
+CAPSTONE-DSA/
+│
+├── src/
+│   ├── day1/
+│   │   ├── dsa/
+│   │   └── inheritance/
+│   │
+│   ├── day2/
+│   ├── day3/
+│   ├── day4/
+│   ├── day5/
+│   ├── day6/
+│   ├── day7/
+│   └── day8/
+│
+├── bin/ (ignored)
+├── README.md
+```
 
-The `JAVA PROJECTS` view allows you to manage your dependencies. More details can be found [here](https://github.com/microsoft/vscode-java-dependency#manage-dependencies).
+---
+
+## 🧠 Topics Covered
+
+* Arrays & Strings
+* Binary Search
+* Stack & Queue
+
+---
+
+## ⚙️ How to Run Code
+
+### 🔹 Compile
+
+```
+javac -d bin src/dayX/.../*.java
+```
+
+### 🔹 Run
+
+```
+java -cp bin packageName.ClassName
+```
+
+---
+
+## 📌 Note
+
+This repository is maintained as part of academic evaluation. Proper folder structure, consistency, and code quality are key evaluation parameters.
+
+---
+
+## ⭐ Connect
+
+* GitHub: https://github.com/Bitsnbytes14
