@@ -1,7 +1,15 @@
-bin/
+# Compiled files
 *.class
+bin/
 
+# IDE files
 .idea/
 .vscode/
+*.iml
 
+# Logs
 *.log
+
+# OS files
+.DS_Store
+Thumbs.db
